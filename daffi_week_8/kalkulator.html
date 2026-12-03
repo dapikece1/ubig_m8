@@ -1,0 +1,113 @@
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+
+<main class="rapor-container">
+
+  <section class="rapor-card">
+
+    <div class="rapor-header">
+      <span class="rapor-label">STUDENT TOOLS</span>
+      <h1>Kalkulator Nilai Rapor</h1>
+      <p>Masukkan data untuk menghitung hasil belajar.</p>
+    </div>
+
+    <form id="form-kalkulator">
+
+      <h3>ߓ렉dentitas Siswa</h3>
+
+      <div class="form-grid">
+        <div>
+          <label>Nama Siswa</label>
+          <input type="text" id="nama-siswa"
+            placeholder="Nama lengkap" required>
+        </div>
+
+        <div>
+          <label>Kelas</label>
+          <input type="text" id="kelas-siswa"
+            placeholder="Contoh: X RPL 1" required>
+        </div>
+      </div>
+
+      <h3>ߓꠉnput Nilai</h3>
+
+      <div class="tabel-wrapper">
+        <table class="tabel-nilai">
+          <thead>
+            <tr>
+              <th>Jenis Nilai</th>
+              <th>Nilai</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>Nilai Tugas</td>
+              <td><input type="number" id="nilai-tugas" min="0" max="100" required></td>
+            </tr>
+
+            <tr>
+              <td>Nilai UTS</td>
+              <td><input type="number" id="nilai-uts" min="0" max="100" required></td>
+            </tr>
+
+            <tr>
+              <td>Nilai UAS</td>
+              <td><input type="number" id="nilai-uas" min="0" max="100" required></td>
+            </tr>
+
+            <tr>
+              <td>Kehadiran (%)</td>
+              <td><input type="number" id="kehadiran" min="0" max="100" required></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p id="pesan-error"></p>
+
+      <button type="submit" class="btn-hitung">
+        Hitung Nilai →
+      </button>
+
+      <button type="reset" class="btn-reset">
+        Reset
+      </button>
+
+    </form>
+
+    <section class="hasil-rapor">
+      <h3>ߏ栈asil Perhitungan</h3>
+
+      <div class="nilai-utama">
+        <span>Nilai Rata-rata</span>
+        <strong id="hasil-rata">-</strong>
+      </div>
+
+      <table class="tabel-hasil">
+        <tr>
+          <td>Nama</td>
+          <td id="hasil-nama">-</td>
+        </tr>
+        <tr>
+          <td>Kelas</td>
+          <td id="hasil-kelas">-</td>
+        </tr>
+        <tr>
+          <td>Predikat</td>
+          <td id="hasil-predikat">-</td>
+        </tr>
+        <tr>
+          <td>Status KKM</td>
+          <td id="hasil-status">-</td>
+        </tr>
+        <tr>
+          <td>Kehadiran</td>
+          <td id="hasil-hadir">-</td>
+        </tr>
+      </table>
+    </section>
+
+  </section>
+</main>
+

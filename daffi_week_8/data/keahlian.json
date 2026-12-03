@@ -1,0 +1,22 @@
+[
+  {
+    "nama": "HTML",
+    "level": "Menengah"
+  },
+  {
+    "nama": "CSS",
+    "level": "Menengah"
+  },
+  {
+    "nama": "JavaScript",
+    "level": "Dasar"
+  },
+  {
+    "nama": "PHP",
+    "level": "Dasar"
+  },
+  {
+    "nama": "MySQL",
+    "level": "Dasar"
+  }
+]
